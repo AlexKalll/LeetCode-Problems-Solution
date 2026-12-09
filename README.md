@@ -540,6 +540,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2274-keep-multiplying-found-values-by-two](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/2274-keep-multiplying-found-values-by-two) |
 | [2277-count-equal-and-divisible-pairs-in-an-array](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/2277-count-equal-and-divisible-pairs-in-an-array) |
 | [2280-count-good-triplets-in-an-array](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/2280-count-good-triplets-in-an-array) |
+| [2301-match-substring-after-replacement](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/2301-match-substring-after-replacement) |
 | [2307-replace-non-coprime-numbers-in-array](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/2307-replace-non-coprime-numbers-in-array) |
 | [2308-divide-array-into-equal-pairs](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/2308-divide-array-into-equal-pairs) |
 | [2316-count-hills-and-valleys-in-an-array](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/2316-count-hills-and-valleys-in-an-array) |
@@ -892,6 +893,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2220-find-all-possible-recipes-from-given-supplies](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/2220-find-all-possible-recipes-from-given-supplies) |
 | [2237-longest-palindrome-by-concatenating-two-letter-words](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/2237-longest-palindrome-by-concatenating-two-letter-words) |
 | [2274-keep-multiplying-found-values-by-two](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/2274-keep-multiplying-found-values-by-two) |
+| [2301-match-substring-after-replacement](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/2301-match-substring-after-replacement) |
 | [2308-divide-array-into-equal-pairs](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/2308-divide-array-into-equal-pairs) |
 | [2402-meeting-rooms-iii](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/2402-meeting-rooms-iii) |
 | [2421-maximum-number-of-pairs-in-array](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/2421-maximum-number-of-pairs-in-array) |
@@ -1186,6 +1188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2243-calculate-digit-sum-of-a-string](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2244-number-of-laser-beams-in-a-bank](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/2244-number-of-laser-beams-in-a-bank) |
 | [2260-divide-a-string-into-groups-of-size-k](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/2260-divide-a-string-into-groups-of-size-k) |
+| [2301-match-substring-after-replacement](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/2301-match-substring-after-replacement) |
 | [2325-number-of-ways-to-select-buildings](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/2325-number-of-ways-to-select-buildings) |
 | [2346-largest-3-same-digit-number-in-string](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/2346-largest-3-same-digit-number-in-string) |
 | [2395-longest-binary-subsequence-less-than-or-equal-to-k](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/2395-longest-binary-subsequence-less-than-or-equal-to-k) |
@@ -1440,6 +1443,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0796-rotate-string](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/0796-rotate-string) |
 | [0812-rotate-string](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/0812-rotate-string) |
+| [2301-match-substring-after-replacement](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/2301-match-substring-after-replacement) |
 | [3474-lexicographically-smallest-generated-string](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/3474-lexicographically-smallest-generated-string) |
 ## Queue
 |  |
