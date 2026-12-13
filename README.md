@@ -1167,6 +1167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1758-minimum-changes-to-make-alternating-binary-string](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/1758-minimum-changes-to-make-alternating-binary-string) |
 | [1784-check-if-binary-string-has-at-most-one-segment-of-ones](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/1784-check-if-binary-string-has-at-most-one-segment-of-ones) |
 | [1818-maximum-score-from-removing-substrings](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/1818-maximum-score-from-removing-substrings) |
+| [1844-replace-all-digits-with-characters](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/1844-replace-all-digits-with-characters) |
 | [1871-jump-game-vii](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/1871-jump-game-vii) |
 | [1873-longest-nice-substring](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/1873-longest-nice-substring) |
 | [1888-minimum-number-of-flips-to-make-the-binary-string-alternating](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/1888-minimum-number-of-flips-to-make-the-binary-string-alternating) |
