@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/0628-maximum-product-of-three-numbers) |
 | [0633-sum-of-square-numbers](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/0633-sum-of-square-numbers) |
 | [0650-2-keys-keyboard](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/0650-2-keys-keyboard) |
+| [0672-bulb-switcher-ii](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/0672-bulb-switcher-ii) |
 | [0679-24-game](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/0679-24-game) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
 | [0788-rotated-digits](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/0788-rotated-digits) |
@@ -1896,6 +1897,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0401-binary-watch](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/0401-binary-watch) |
 | [0461-hamming-distance](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/0461-hamming-distance) |
 | [0645-set-mismatch](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/0645-set-mismatch) |
+| [0672-bulb-switcher-ii](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/0672-bulb-switcher-ii) |
 | [0693-binary-number-with-alternating-bits](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/0693-binary-number-with-alternating-bits) |
 | [0756-pyramid-transition-matrix](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/0756-pyramid-transition-matrix) |
 | [0762-prime-number-of-set-bits-in-binary-representation](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/0762-prime-number-of-set-bits-in-binary-representation) |
@@ -2478,6 +2480,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0515-find-largest-value-in-each-tree-row](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/0515-find-largest-value-in-each-tree-row) |
 | [0529-minesweeper](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/0529-minesweeper) |
 | [0547-number-of-provinces](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/0684-redundant-connection) |
 | [0690-employee-importance](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/0690-employee-importance) |
 | [0695-max-area-of-island](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/0695-max-area-of-island) |
@@ -2551,6 +2554,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0529-minesweeper](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/0529-minesweeper) |
 | [0542-01-matrix](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/0684-redundant-connection) |
 | [0690-employee-importance](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/0690-employee-importance) |
 | [0695-max-area-of-island](https://github.com/AlexKalll/LeetCode-Problems-Solution/tree/master/0695-max-area-of-island) |
